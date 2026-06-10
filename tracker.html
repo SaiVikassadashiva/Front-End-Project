@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskTracker - Assignment Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">📚 TaskTracker</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="tracker.html">Tracker</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- TRACKER SECTION -->
+    <div class="container">
+
+        <header>
+            <h1>TaskTracker</h1>
+            <p>Stay Organized & Never Miss a Deadline!</p>
+        </header>
+
+        <!-- STATS -->
+        <div class="stats">
+
+            <div class="card">
+                <h3>Total</h3>
+                <span id="totalTasks">0</span>
+            </div>
+
+            <div class="card">
+                <h3>Pending</h3>
+                <span id="pendingTasks">0</span>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <span id="completedTasks">0</span>
+            </div>
+
+        </div>
+
+        <!-- ADD TASK FORM -->
+        <div class="form-container">
+
+            <input
+                type="text"
+                id="title"
+                placeholder="Assignment Title">
+
+            <input
+                type="text"
+                id="subject"
+                placeholder="Subject">
+
+            <input
+                type="date"
+                id="date">
+
+            <select id="priority">
+
+                <option value="High">
+                    High Priority
+                </option>
+
+                <option value="Medium">
+                    Medium Priority
+                </option>
+
+                <option value="Low">
+                    Low Priority
+                </option>
+
+            </select>
+
+            <button onclick="addTask()">
+                Add Assignment
+            </button>
+
+        </div>
+
+        <!-- SEARCH AND FILTER -->
+
+        <div class="search-filter">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="🔍 Search Assignment">
+
+            <select id="filter">
+
+                <option value="all">
+                    All
+                </option>
+
+                <option value="pending" selected>
+                    Pending
+                </option>
+
+                <option value="completed">
+                    Completed
+                </option>
+
+            </select>
+
+        </div>
+
+        <!-- TASK LIST -->
+
+        <div id="taskList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
